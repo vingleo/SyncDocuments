@@ -5546,8 +5546,12 @@ ANTONYMS: finite, TEMPORARY.
 参见：不朽的、无限的、单调的、永久的、持续的。
 反义词：有限的、暂时的。
 
-4.300 Examine
+4.300 Examine （检查/审视）
+All these words mean to look something over or inquire into it, usually for a definite purpose. Examine is the general word; it can refer to a cursory look or a thorough study of all details. Investigate, scrutinize and inspect mean to examine thoroughly, but their connotations vary. To investigate is to make a methodical, searching inquiry into a complex situation in an effort to uncover the facts.
+这些词都有“查看”或“探究”某事的意思，通常带有明确的目的。“Examine”是一个通用词，既可指粗略地看一眼，也可指对所有细节进行彻底的研究。“Investigate”、“scrutinize”和“inspect”都含有“彻底检查”之意，但侧重点各不相同。“Investigate”指针对复杂情况进行系统、深入的探究，旨在查明事实真相。
 
+Scrutinize suggests examining critically and with painstaking attention to detail: a printer scrutinizing a photographic transparency for specks of dust or imperfections. Inspect usually implies that the object of one’s attention is being critically compared to a standard of excellence, quality or the like, with a view towards noting discrepancies or deficiencies in the former: firemen inspecting an abandoned warehouse for potential fire hazards; a sergeant inspecting the rifles of his men. One may examine, scrutinize or inspect a person, an inanimate object or a situation; investigate is usually applied to situations or events, except in the case of formal inquiries into the lives or actions of a person, because he is suspected of a crime or because he has applied for a job of a particularly sensitive nature: to investigate the background of a potential member of the secret service. [The detective investigating the murder case examined the body, inspected the scene of the crime, and scrutinized the weapon for clues.]
+“Scrutinize”侧重于以批判性的眼光进行极其细致的审视：例如，印刷工仔细检查摄影底片，查看是否有灰尘或瑕疵。“Inspect”通常暗示将所观察的对象与某种卓越标准、质量要求等进行严格比对，旨在发现其中的差异或缺陷：例如，消防员检查废弃仓库以排查潜在的火灾隐患；士官检查下属的步枪。“Examine”、“scrutinize”或“inspect”的对象可以是人、无生命物体或某种情况；而“investigate”通常用于情况或事件。不过，当针对个人的生活或行为进行正式调查时（例如因涉嫌犯罪，或因申请了性质极为敏感的职位），也可用“investigate”：例如，调查某位潜在特工人员的背景。[负责调查谋杀案的侦探检查了尸体，勘察了犯罪现场，并仔细审视了凶器，试图从中寻找线索。]
 
 
 ************************************************************************************

@@ -5146,7 +5146,42 @@ The clause below provides a warranty about the quality of the goods to be suppli
 Party A warrants that all goods delivered under this contract shall be free from defects in material and workmanship, conform to applicable specifications and drawings and free from design defects and suitable for the purposes intended by Party B. Party B’s approval of designs provided to it by Party A shall not relieve Party A of its obligations under any provision of this contract including the warranty contained in this clause.
 
 10.5 BOILERPLATE CLAUSES 
+Agency and partnership
+Commercial contracts sometimes include provisions stating that one party cannot bind the other parties or act on their behalf except where this is specifically provided for in the contract. The purpose of such provisions is to prevent an assumption arising, in respect of a long-term business relationship, that an agency or partnership relationship may have arisen.
 
+The clause set out below simply asserts that no partnership exists under the contract.
+Nothing in this contract shall be deemed to constitute a partnership between the parties.
+Vocabulary: see 4.4.10 for an explanation of the meaning of ‘deemed’.
+
+Agents for service
+In some cases, a party may require that documents issued by a court or some other party in relation to a court case should be served upon (i.e. sent in a legally prescribed or agreed manner) someone other than the party concerned. A clause may be included in a commercial contract, which specifically provides that this is agreed between the parties in the event of future legal proceedings.
+
+The clause set out below authorises an agent to accept service on Party A’s behalf and specifies the details of that agent for the benefit of the other parties.
+
+Party A irrevocably appoints [insert name] at present of [insert address] to receive on its behalf service of proceedings issued out of the courts in any action or proceedings arising out of or in connection with this contract.
+
+Vocabulary: the word ‘irrevocably’ means that the appointment cannot be revoked (i.e. cancelled).
+
+Amendment or variation
+This type of clause normally deals with the issue of whether and to what extent the parties may amend an agreement, and the procedure to be followed if amendment takes place. The clause will typically specify who is entitled to make amendments, with whom they must be agreed, the manner in which they are to be made, and whether amendments may be made to the whole contract or only to specified parts of it.
+
+The clause set out below provides that there is no automatic right to make amendments or variations to the contract, and therefore these may only be made with the written consent of both parties.
+
+No amendment or variation to this contract shall take effect unless it is made in writing and signed by the authorised representatives of each of the Parties.
+
+Announcements
+The purpose of this clause is to control the extent to which and the manner in which information is released into the public domain about an existing contract or about negotiations to enter into a contract. This is particularly important for public companies (where the information could affect the share price), as well as to companies subject to close regulatory control or media scrutiny.
+
+Such a clause will usually state whether announcements are allowed, who is entitled to make them, whether the consent of other parties is required, whether the wording of the announcement needs to be agreed, and so forth.
+
+The clause below provides that announcements may only be made if both parties agree to them or they are necessary for legal reasons. The clause also imposes a duty on the parties to consult each other prior to the announcement.
+
+No announcement of any kind shall be made in respect of the subject matter of this contract except as specifically agreed between the parties or if an announcement is required by law. Any announcement by either party and so required by law shall only be issued after prior consultation with the other party.
+
+Arbitration and ADR (alternative dispute resolution)
+The purpose of an arbitration clause in a contract is to enable the resolution of disputes between the contracting parties by an impartial third party or panel acting in a judicial manner.
+
+Clauses on this issue generally address issues including whether an expert should be used in the arbitral proceedings, the duration of the arbitration agreement, the number of arbitrators to be used, the method of appointment of the arbitrator(s), the language and law to be used in the arbitration proceedings, and whether the decision reached in arbitration should be final (i.e. should the clause exclude the possibility of further appeal to the court?), and so forth.
 
 
 
